@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamnaa ♥ Sweater Day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Quicksand:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+  <!-- cinematic subtitles -->
+  <div id="captions"><span id="caption-text"></span></div>
+  <div id="chapter-title"></div>
+
+  <!-- 0. welcome -->
+  <section id="welcome" class="overlay">
+    <div class="welcome-box">
+      <p class="eyebrow">for my favourite person</p>
+      <h1 id="welcome-title">Kamnaa</h1>
+      <p id="welcome-sub" class="sub">A little winter story, made only for you</p>
+      <button id="enter-btn" class="btn big">Enter ♥</button>
+      <p class="tiny">Best experienced on a laptop, full screen, with sound on 🎧</p>
+    </div>
+  </section>
+
+  <!-- 3. reveal activity -->
+  <section id="reveal" class="overlay hidden">
+    <div class="reveal-box">
+      <p id="reveal-text" class="reveal-line"></p>
+      <div id="reveal-stage" class="reveal-stage">
+        <canvas id="frost"></canvas>
+        <img id="sweater-img" src="/img/sweater.jpg" alt="Sweater" draggable="false">
+      </div>
+      <div id="sketch-stage" class="sketch-stage hidden">
+        <canvas id="sketch"></canvas>
+      </div>
+      <p id="reveal-hint" class="tiny"></p>
+    </div>
+  </section>
+
+  <!-- 5. ask -->
+  <section id="ask" class="overlay hidden">
+    <div class="ask-box">
+      <p id="ask-l1" class="ask-line"></p>
+      <p id="ask-l2" class="ask-line second"></p>
+      <div class="ask-buttons">
+        <button id="yes-btn" class="btn big">Yes 💚</button>
+        <button id="no-btn" class="btn ghost">No</button>
+      </div>
+      <p id="taunt" class="taunt"></p>
+    </div>
+  </section>
+
+  <!-- 5b. great choice -->
+  <section id="great" class="overlay hidden"><h2 class="great-text" id="great-text"></h2></section>
+
+  <!-- 6. checkout -->
+  <section id="checkout" class="overlay hidden">
+    <div class="card">
+      <h2 id="co-title">Checkout</h2>
+      <div class="co-row product">
+        <img src="/img/sweater.jpg" alt="">
+        <div>
+          <h3 id="co-product"></h3>
+          <p id="co-variant" class="muted"></p>
+          <p class="price"><span id="co-price" class="strike"></span> <span id="co-price-now"></span></p>
+        </div>
+      </div>
+      <div class="co-row">
+        <label>Coupon code</label>
+        <div class="coupon">
+          <input id="coupon-input" type="text" placeholder="Have a coupon?" readonly>
+          <button id="coupon-btn" class="btn small">Apply coupon</button>
+        </div>
+        <p id="coupon-msg" class="coupon-msg"></p>
+      </div>
+      <div class="co-row lines">
+        <div><span>Subtotal</span><span id="co-sub"></span></div>
+        <div class="disc hidden" id="co-disc-row"><span>Coupon discount (100%)</span><span id="co-disc"></span></div>
+        <div><span>Delivery</span><span>FREE · by hand 🚲</span></div>
+        <div class="total"><span>Total</span><span id="co-total"></span></div>
+      </div>
+      <div class="co-row small-lines">
+        <p><b>Deliver to:</b> <span id="co-address"></span></p>
+        <p><b>Payment:</b> <span id="co-payment"></span></p>
+      </div>
+      <p id="co-free" class="free-banner hidden"></p>
+      <button id="place-btn" class="btn big wide" disabled>Place order</button>
+    </div>
+  </section>
+
+  <!-- 6b. thanks -->
+  <section id="thanks" class="overlay hidden">
+    <div class="thanks-box">
+      <h2 id="thanks-title"></h2>
+      <p id="thanks-order" class="muted"></p>
+      <p id="thanks-sub" class="thanks-sub"></p>
+      <p id="thanks-note" class="sub"></p>
+    </div>
+  </section>
+
+  <div id="fade"></div>
+  <div id="end-card" class="overlay hidden">
+    <div class="welcome-box"><h1>Kamnaa</h1><p class="sub">Happy Sweater Day ♥</p>
+      <button id="replay-btn" class="btn">Watch again</button></div>
+  </div>
+
+  <div id="hud">
+    <button id="mute-btn" title="Sound">🔊</button>
+    <button id="fs-btn" title="Full screen">⛶</button>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="/js/util.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/people.js"></script>
+  <script src="/js/scene_welcome.js"></script>
+  <script src="/js/scene_forest.js"></script>
+  <script src="/js/scene_romance.js"></script>
+  <script src="/js/scene_lake.js"></script>
+  <script src="/js/scene_finale.js"></script>
+  <script src="/js/reveal.js"></script>
+  <script src="/js/ui.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

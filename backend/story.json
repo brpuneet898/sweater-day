@@ -1,0 +1,127 @@
+{
+  "title": "Kamnaa",
+  "subtitle": "A little winter story, made only for you",
+  "order": {
+    "delivery_text": "Your order will reach you today, 3rd December 2026",
+    "delivery_date": "3rd December 2026"
+  },
+  "chapters": {
+    "forest": {
+      "title": "Chapter I  ·  The Cold Forest",
+      "duration": 200,
+      "captions": [
+        { "at": 1,   "text": "Some winters are colder than others..." },
+        { "at": 12,  "text": "The kind of cold that sneaks right into your bones." },
+        { "at": 24,  "text": "But tonight the forest is quiet, and the snow is soft." },
+        { "at": 37,  "text": "And somewhere between the pines, two people walk side by side." },
+        { "at": 51,  "text": "She pulls her coat tighter. She would never say it, but she is freezing." },
+        { "at": 65,  "text": "He notices. He always notices." },
+        { "at": 79,  "text": "She laughs at nothing in particular. He thinks it is the best sound in the world." },
+        { "at": 93,  "text": "Every snowflake seems to slow down, just to listen." },
+        { "at": 107, "text": "Their breath turns into little clouds, and drifts away together." },
+        { "at": 121, "text": "He walks a little closer. Their shoulders touch." },
+        { "at": 135, "text": "Neither of them says anything. Neither of them needs to." },
+        { "at": 149, "text": "Some people feel like home, even in the middle of a snowy forest." },
+        { "at": 163, "text": "Far ahead, between the trees, a tiny golden light flickers." },
+        { "at": 177, "text": "A clearing. A fire. A night made for two." },
+        { "at": 190, "text": "Come, Kamnaa. Let's keep walking." }
+      ]
+    },
+    "romance": {
+      "title": "Chapter II  ·  Warm Hearts",
+      "duration": 215,
+      "captions": [
+        { "at": 1,   "text": "A small fire, a sky full of stars, and nowhere else to be." },
+        { "at": 15,  "text": "The cold cannot reach them here. Not with the fire, and not with each other." },
+        { "at": 29,  "text": "He holds out his hand. She takes it without a second thought." },
+        { "at": 44,  "text": "Above them, the sky begins to glow: green, then gold, then pink." },
+        { "at": 58,  "text": "A slow dance in the snow, with no music but the crackle of the fire." },
+        { "at": 73,  "text": "She rests her head on his shoulder. Time forgets to move." },
+        { "at": 88,  "text": "Fireflies in winter? Maybe the universe makes exceptions for nights like this." },
+        { "at": 102, "text": "\"Stay like this forever,\" she whispers. He smiles. \"Okay.\"" },
+        { "at": 116, "text": "But he is hiding a little secret behind his back..." },
+        { "at": 128, "text": "He remembered every single time she said she was cold." },
+        { "at": 140, "text": "\"Close your eyes,\" he says. \"And hold out your hands.\"" },
+        { "at": 152, "text": "A soft box. A ribbon. And inside, something warm, made just for her." },
+        { "at": 164, "text": "A sweater. Soft as a cloud, green as the pines around them." },
+        { "at": 176, "text": "She slips it on, and it fits like a hug that never lets go." },
+        { "at": 188, "text": "Her eyes sparkle. That smile. The one he would cross a hundred forests for." },
+        { "at": 202, "text": "No more cold. Not tonight. Not ever." }
+      ]
+    },
+    "reveal": {
+      "title": "Chapter III  ·  The Surprise",
+      "intro": "Something is wrapped up in a layer of frost...",
+      "hint": "Rub the white patch with your mouse (or finger) to uncover it",
+      "keep": "Keep rubbing, you're almost there...",
+      "done": "Your sweater. Soft, warm, and made for you.",
+      "sketch_intro": "But the best thing about it is who is wearing it...",
+      "sketch_done": "That smile. My favourite thing in the whole world."
+    },
+    "lake": {
+      "title": "Chapter IV  ·  A Thousand Wishes",
+      "duration": 150,
+      "captions": [
+        { "at": 1,   "text": "Far from the forest, a quiet lake holds the whole sky." },
+        { "at": 14,  "text": "A thousand lanterns rise, each one carrying a wish." },
+        { "at": 28,  "text": "He does not need to make his. It is standing right beside him." },
+        { "at": 42,  "text": "She looks at the sweater, then at him, then at the moon, then at him again." },
+        { "at": 56,  "text": "\"Thank you,\" she says softly. \"For noticing me. For everything.\"" },
+        { "at": 70,  "text": "He tucks her hair behind her ear. The lanterns blur into stars." },
+        { "at": 84,  "text": "Foreheads touch. The whole world holds its breath." },
+        { "at": 98,  "text": "There are a lot of words for love. But this silence says it best." },
+        { "at": 112, "text": "Somewhere, a lantern floats up and whispers her name: Kamnaa." },
+        { "at": 127, "text": "Every wish he sent up tonight was the very same one." },
+        { "at": 139, "text": "And she is the answer to all of them." }
+      ]
+    },
+    "ask": {
+      "line1": "Aah... you like this sweater, don't you? 😏",
+      "line2": "Ohooo... would you like to order it?",
+      "yes": "Yes 💚",
+      "no": "No",
+      "taunts": [
+        "Nice try 😏",
+        "Too slow!",
+        "Nope, not today!",
+        "Haha, catch me if you can!",
+        "You know you want the Yes 😌",
+        "That button is shy 🙈",
+        "Almost! ...not really."
+      ]
+    },
+    "great": "Great choice! 🎉",
+    "checkout": {
+      "title": "Checkout",
+      "product": "Cozy Teal Teddy Zip Sweater",
+      "variant": "Colour: Forest Teal  ·  Size: Just right  ·  Qty: 1",
+      "price": 2499,
+      "coupon_code": "KAMNAA-FOREVER",
+      "free_text": "This sweater is exclusively FREE for you, Kamnaa 💝",
+      "address": "Kamnaa, wherever my heart is",
+      "payment": "Paid in hugs, kisses & one very big smile"
+    },
+    "thanks": {
+      "title": "Thank you for ordering! 💚",
+      "sub": "Your order will reach you today, 3rd December 2026",
+      "note": "Handpicked, hand-packed and hand-delivered with love."
+    },
+    "finale": {
+      "title": "Chapter V  ·  Forever Winter, Forever Warm",
+      "duration": 150,
+      "captions": [
+        { "at": 1,   "text": "Your sweater is on its way. But the real gift was never the sweater." },
+        { "at": 15,  "text": "It is every winter I get to spend wrapped around you." },
+        { "at": 29,  "text": "Every cold morning that feels warm, just because you exist." },
+        { "at": 43,  "text": "Every ordinary day that you quietly turn into a story." },
+        { "at": 57,  "text": "Look up. Every star is a moment you made beautiful." },
+        { "at": 71,  "text": "I cannot promise a life without cold days." },
+        { "at": 84,  "text": "But I can promise a warm place, always, right here with me." },
+        { "at": 98,  "text": "Kamnaa, you are my favourite person, my favourite smile, my favourite everything." },
+        { "at": 114, "text": "Happy Sweater Day, my love." },
+        { "at": 126, "text": "Wear it. Stay warm. Stay mine. 💗" },
+        { "at": 138, "text": "Forever yours." }
+      ]
+    }
+  }
+}
